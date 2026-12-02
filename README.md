@@ -74,7 +74,7 @@ vector extraction method) and reads emotion vectors from this bundle's own
 - torch >=2.4, transformers >=4.44, scikit-learn, scipy, matplotlib, numpy
 - anthropic (only for the reward_hacking Sonnet-4.5 scripts; requires
   `ANTHROPIC_API_KEY` in the environment)
-- EmotionScope (https://github.com/...) with the two patched files above
+- [EmotionScope](https://github.com/AidanZach/EmotionScope) at commit [`8e8a2ae`](https://github.com/AidanZach/EmotionScope/tree/8e8a2aeef40d0461c60aee6451ec95c7b2fb8856).) with the two patched files above
   applied, only needed if re-extracting vectors from scratch
 - Gemma 2 2B IT access on HuggingFace (accept license, set `HF_TOKEN`)
 
