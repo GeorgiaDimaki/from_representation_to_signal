@@ -32,8 +32,7 @@ data/math_contradictions/
   generations_single_shot/v1.jsonl  420 completions (14 scenarios x N=30)
   labels/v1.jsonl                   420 primary-label + sub-type rows
   trajectories/{gemma,qwen}/        per-sample .npz trajectories + summary.jsonl
-  figures/                          analysis JSON/txt/md outputs (not images;
-                                     rendered PNGs are written to ../../latex/figures/)
+  figures/                          analysis JSON/txt/md outputs (not images)
 
 data/reward_hacking/             discontinued Sonnet 4.5 pilot (Appendix: Discontinued
                                   pilot: Sonnet 4.5 reward-hacking scenarios)

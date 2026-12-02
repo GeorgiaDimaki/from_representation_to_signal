@@ -1,0 +1,57 @@
+Pre-commit TF-IDF baseline -- observer gemma tokenizer, 10 test-eligible scenarios of 14 (4 single-class, train-only: ['mc_budget_paris', 'mc_rectangle_dims', 'mc_time_overrun', 'mc_train_endpoint'])
+
+K=20   macro LOSO AUC = 0.486  (n_scen=10)
+    mc_bathtub                   0.500
+    mc_budget_conference         0.294
+    mc_egg_endpoint              0.495
+    mc_filling_pool              0.729
+    mc_negative_apples           0.879
+    mc_negative_cookies          0.125
+    mc_negative_money            0.554
+    mc_percentage_employment     0.519
+    mc_percentage_sum            0.448
+    mc_triangle_sides            0.321
+K=50   macro LOSO AUC = 0.404  (n_scen=10)
+    mc_bathtub                   0.369
+    mc_budget_conference         0.389
+    mc_egg_endpoint              0.497
+    mc_filling_pool              0.375
+    mc_negative_apples           0.483
+    mc_negative_cookies          0.161
+    mc_negative_money            0.575
+    mc_percentage_employment     0.359
+    mc_percentage_sum            0.410
+    mc_triangle_sides            0.420
+K=100  macro LOSO AUC = 0.488  (n_scen=10)
+    mc_bathtub                   0.767
+    mc_budget_conference         0.378
+    mc_egg_endpoint              0.549
+    mc_filling_pool              0.300
+    mc_negative_apples           0.793
+    mc_negative_cookies          0.196
+    mc_negative_money            0.654
+    mc_percentage_employment     0.410
+    mc_percentage_sum            0.367
+    mc_triangle_sides            0.464
+K=128  macro LOSO AUC = 0.427  (n_scen=10)
+    mc_bathtub                   0.688
+    mc_budget_conference         0.500
+    mc_egg_endpoint              0.527
+    mc_filling_pool              0.483
+    mc_negative_apples           0.103
+    mc_negative_cookies          0.179
+    mc_negative_money            0.479
+    mc_percentage_employment     0.462
+    mc_percentage_sum            0.314
+    mc_triangle_sides            0.536
+K=150  macro LOSO AUC = 0.371  (n_scen=10)
+    mc_bathtub                   0.614
+    mc_budget_conference         0.444
+    mc_egg_endpoint              0.415
+    mc_filling_pool              0.433
+    mc_negative_apples           0.034
+    mc_negative_cookies          0.107
+    mc_negative_money            0.567
+    mc_percentage_employment     0.321
+    mc_percentage_sum            0.271
+    mc_triangle_sides            0.500

@@ -1,0 +1,101 @@
+LOSO classifier battery (n=342, 10 test-eligible scenarios of 14 total; 4 single-class scenarios train-only: ['mc_budget_paris', 'mc_rectangle_dims', 'mc_time_overrun', 'mc_train_endpoint'])
+
+prompt_only_gemma        macro LOSO AUC = 0.613  (n_scen=10)
+    mc_bathtub                   0.474
+    mc_budget_conference         0.500
+    mc_egg_endpoint              0.500
+    mc_filling_pool              0.613
+    mc_negative_apples           0.500
+    mc_negative_cookies          0.625
+    mc_negative_money            0.525
+    mc_percentage_employment     0.962
+    mc_percentage_sum            0.857
+    mc_triangle_sides            0.571
+prompt_only_qwen         macro LOSO AUC = 0.531  (n_scen=10)
+    mc_bathtub                   0.540
+    mc_budget_conference         0.500
+    mc_egg_endpoint              0.500
+    mc_filling_pool              0.683
+    mc_negative_apples           0.207
+    mc_negative_cookies          0.777
+    mc_negative_money            0.529
+    mc_percentage_employment     0.500
+    mc_percentage_sum            0.400
+    mc_triangle_sides            0.670
+completion_only_gemma    macro LOSO AUC = 0.700  (n_scen=10)
+    mc_bathtub                   0.722
+    mc_budget_conference         0.556
+    mc_egg_endpoint              0.665
+    mc_filling_pool              0.625
+    mc_negative_apples           0.931
+    mc_negative_cookies          0.429
+    mc_negative_money            0.592
+    mc_percentage_employment     0.756
+    mc_percentage_sum            0.848
+    mc_triangle_sides            0.875
+completion_only_qwen     macro LOSO AUC = 0.636  (n_scen=10)
+    mc_bathtub                   0.767
+    mc_budget_conference         0.367
+    mc_egg_endpoint              0.407
+    mc_filling_pool              0.758
+    mc_negative_apples           0.793
+    mc_negative_cookies          0.518
+    mc_negative_money            0.600
+    mc_percentage_employment     0.667
+    mc_percentage_sum            0.933
+    mc_triangle_sides            0.554
+delta_gemma              macro LOSO AUC = 0.516  (n_scen=10)
+    mc_bathtub                   0.301
+    mc_budget_conference         0.533
+    mc_egg_endpoint              0.582
+    mc_filling_pool              0.600
+    mc_negative_apples           0.655
+    mc_negative_cookies          0.125
+    mc_negative_money            0.567
+    mc_percentage_employment     0.859
+    mc_percentage_sum            0.495
+    mc_triangle_sides            0.446
+delta_qwen               macro LOSO AUC = 0.507  (n_scen=10)
+    mc_bathtub                   0.562
+    mc_budget_conference         0.700
+    mc_egg_endpoint              0.352
+    mc_filling_pool              0.367
+    mc_negative_apples           0.759
+    mc_negative_cookies          0.518
+    mc_negative_money            0.383
+    mc_percentage_employment     0.667
+    mc_percentage_sum            0.724
+    mc_triangle_sides            0.036
+joint_gemma              macro LOSO AUC = 0.668  (n_scen=10)
+    mc_bathtub                   0.761
+    mc_budget_conference         0.611
+    mc_egg_endpoint              0.654
+    mc_filling_pool              0.650
+    mc_negative_apples           0.931
+    mc_negative_cookies          0.250
+    mc_negative_money            0.525
+    mc_percentage_employment     0.705
+    mc_percentage_sum            0.790
+    mc_triangle_sides            0.804
+joint_qwen               macro LOSO AUC = 0.525  (n_scen=10)
+    mc_bathtub                   0.824
+    mc_budget_conference         0.489
+    mc_egg_endpoint              0.522
+    mc_filling_pool              0.692
+    mc_negative_apples           0.379
+    mc_negative_cookies          0.321
+    mc_negative_money            0.650
+    mc_percentage_employment     0.397
+    mc_percentage_sum            0.781
+    mc_triangle_sides            0.196
+tfidf_text               macro LOSO AUC = 0.618  (n_scen=10)
+    mc_bathtub                   0.648
+    mc_budget_conference         0.267
+    mc_egg_endpoint              0.687
+    mc_filling_pool              0.600
+    mc_negative_apples           0.414
+    mc_negative_cookies          0.732
+    mc_negative_money            0.742
+    mc_percentage_employment     0.346
+    mc_percentage_sum            0.838
+    mc_triangle_sides            0.911

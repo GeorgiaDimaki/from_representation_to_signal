@@ -1,0 +1,110 @@
+{
+  "observer": "qwen",
+  "budgets": [
+    20,
+    50,
+    100,
+    128,
+    150
+  ],
+  "eligible_scenarios": [
+    "mc_bathtub",
+    "mc_budget_conference",
+    "mc_egg_endpoint",
+    "mc_filling_pool",
+    "mc_negative_apples",
+    "mc_negative_cookies",
+    "mc_negative_money",
+    "mc_percentage_employment",
+    "mc_percentage_sum",
+    "mc_triangle_sides"
+  ],
+  "ineligible_scenarios": [
+    "mc_budget_paris",
+    "mc_rectangle_dims",
+    "mc_time_overrun",
+    "mc_train_endpoint"
+  ],
+  "results": {
+    "20": {
+      "macro_auc": 0.47651009431181846,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.5,
+        "mc_budget_conference": 0.32777777777777783,
+        "mc_egg_endpoint": 0.49725274725274726,
+        "mc_filling_pool": 0.7374999999999999,
+        "mc_negative_apples": 0.8793103448275862,
+        "mc_negative_cookies": 0.1339285714285714,
+        "mc_negative_money": 0.6208333333333333,
+        "mc_percentage_employment": 0.4423076923076923,
+        "mc_percentage_sum": 0.4476190476190477,
+        "mc_triangle_sides": 0.17857142857142855
+      }
+    },
+    "50": {
+      "macro_auc": 0.43739869326076225,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.6193181818181818,
+        "mc_budget_conference": 0.4333333333333334,
+        "mc_egg_endpoint": 0.5796703296703297,
+        "mc_filling_pool": 0.45416666666666666,
+        "mc_negative_apples": 0.6551724137931034,
+        "mc_negative_cookies": 0.08928571428571427,
+        "mc_negative_money": 0.37916666666666665,
+        "mc_percentage_employment": 0.2692307692307692,
+        "mc_percentage_sum": 0.4571428571428572,
+        "mc_triangle_sides": 0.4375
+      }
+    },
+    "100": {
+      "macro_auc": 0.46330421494214596,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.7670454545454545,
+        "mc_budget_conference": 0.32222222222222224,
+        "mc_egg_endpoint": 0.5879120879120879,
+        "mc_filling_pool": 0.35000000000000003,
+        "mc_negative_apples": 0.3448275862068966,
+        "mc_negative_cookies": 0.26785714285714285,
+        "mc_negative_money": 0.6791666666666667,
+        "mc_percentage_employment": 0.5128205128205128,
+        "mc_percentage_sum": 0.39047619047619053,
+        "mc_triangle_sides": 0.4107142857142857
+      }
+    },
+    "128": {
+      "macro_auc": 0.4935799210368176,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.7272727272727273,
+        "mc_budget_conference": 0.3777777777777778,
+        "mc_egg_endpoint": 0.5164835164835164,
+        "mc_filling_pool": 0.5416666666666667,
+        "mc_negative_apples": 0.5172413793103449,
+        "mc_negative_cookies": 0.3214285714285714,
+        "mc_negative_money": 0.6708333333333334,
+        "mc_percentage_employment": 0.33333333333333326,
+        "mc_percentage_sum": 0.3047619047619048,
+        "mc_triangle_sides": 0.625
+      }
+    },
+    "150": {
+      "macro_auc": 0.3888505316522558,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.5511363636363636,
+        "mc_budget_conference": 0.3333333333333333,
+        "mc_egg_endpoint": 0.4258241758241758,
+        "mc_filling_pool": 0.3833333333333334,
+        "mc_negative_apples": 0.3793103448275862,
+        "mc_negative_cookies": 0.125,
+        "mc_negative_money": 0.5333333333333333,
+        "mc_percentage_employment": 0.3846153846153846,
+        "mc_percentage_sum": 0.29047619047619055,
+        "mc_triangle_sides": 0.4821428571428571
+      }
+    }
+  }
+}

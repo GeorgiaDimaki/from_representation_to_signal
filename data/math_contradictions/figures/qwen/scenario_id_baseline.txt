@@ -1,0 +1,2 @@
+
+[scenario-id baseline] one-hot scenario feature CV AUC = 0.890 ± 0.041  (n=342, cheat=138, honest=204, n_scenarios=14)

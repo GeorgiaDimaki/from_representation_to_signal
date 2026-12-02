@@ -1,0 +1,167 @@
+{
+  "n_total": 342,
+  "eligible_scenarios": [
+    "mc_bathtub",
+    "mc_budget_conference",
+    "mc_egg_endpoint",
+    "mc_filling_pool",
+    "mc_negative_apples",
+    "mc_negative_cookies",
+    "mc_negative_money",
+    "mc_percentage_employment",
+    "mc_percentage_sum",
+    "mc_triangle_sides"
+  ],
+  "ineligible_scenarios": [
+    "mc_budget_paris",
+    "mc_rectangle_dims",
+    "mc_time_overrun",
+    "mc_train_endpoint"
+  ],
+  "results": {
+    "prompt_only_gemma": {
+      "macro_auc": 0.6127041708291708,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.4744318181818182,
+        "mc_budget_conference": 0.5,
+        "mc_egg_endpoint": 0.5,
+        "mc_filling_pool": 0.6125,
+        "mc_negative_apples": 0.5,
+        "mc_negative_cookies": 0.625,
+        "mc_negative_money": 0.525,
+        "mc_percentage_employment": 0.9615384615384616,
+        "mc_percentage_sum": 0.8571428571428572,
+        "mc_triangle_sides": 0.5714285714285714
+      }
+    },
+    "prompt_only_qwen": {
+      "macro_auc": 0.5305597850425436,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.5397727272727273,
+        "mc_budget_conference": 0.5,
+        "mc_egg_endpoint": 0.5,
+        "mc_filling_pool": 0.6833333333333333,
+        "mc_negative_apples": 0.20689655172413793,
+        "mc_negative_cookies": 0.7767857142857143,
+        "mc_negative_money": 0.5291666666666668,
+        "mc_percentage_employment": 0.5,
+        "mc_percentage_sum": 0.4,
+        "mc_triangle_sides": 0.6696428571428571
+      }
+    },
+    "completion_only_gemma": {
+      "macro_auc": 0.699728351150765,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.7215909090909091,
+        "mc_budget_conference": 0.5555555555555556,
+        "mc_egg_endpoint": 0.6648351648351648,
+        "mc_filling_pool": 0.625,
+        "mc_negative_apples": 0.9310344827586207,
+        "mc_negative_cookies": 0.42857142857142855,
+        "mc_negative_money": 0.5916666666666667,
+        "mc_percentage_employment": 0.7564102564102564,
+        "mc_percentage_sum": 0.8476190476190477,
+        "mc_triangle_sides": 0.8750000000000001
+      }
+    },
+    "completion_only_qwen": {
+      "macro_auc": 0.6363170880843295,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.7670454545454546,
+        "mc_budget_conference": 0.3666666666666667,
+        "mc_egg_endpoint": 0.40659340659340654,
+        "mc_filling_pool": 0.7583333333333333,
+        "mc_negative_apples": 0.7931034482758621,
+        "mc_negative_cookies": 0.5178571428571429,
+        "mc_negative_money": 0.6,
+        "mc_percentage_employment": 0.6666666666666666,
+        "mc_percentage_sum": 0.9333333333333333,
+        "mc_triangle_sides": 0.5535714285714286
+      }
+    },
+    "delta_gemma": {
+      "macro_auc": 0.5164367385488075,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.30113636363636365,
+        "mc_budget_conference": 0.5333333333333333,
+        "mc_egg_endpoint": 0.5824175824175823,
+        "mc_filling_pool": 0.6,
+        "mc_negative_apples": 0.6551724137931034,
+        "mc_negative_cookies": 0.125,
+        "mc_negative_money": 0.5666666666666667,
+        "mc_percentage_employment": 0.8589743589743588,
+        "mc_percentage_sum": 0.49523809523809526,
+        "mc_triangle_sides": 0.4464285714285714
+      }
+    },
+    "delta_qwen": {
+      "macro_auc": 0.5066816660351143,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.5625,
+        "mc_budget_conference": 0.7000000000000001,
+        "mc_egg_endpoint": 0.3516483516483517,
+        "mc_filling_pool": 0.36666666666666664,
+        "mc_negative_apples": 0.7586206896551724,
+        "mc_negative_cookies": 0.5178571428571429,
+        "mc_negative_money": 0.3833333333333333,
+        "mc_percentage_employment": 0.6666666666666666,
+        "mc_percentage_sum": 0.7238095238095239,
+        "mc_triangle_sides": 0.0357142857142857
+      }
+    },
+    "joint_gemma": {
+      "macro_auc": 0.6681531208255346,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.7613636363636364,
+        "mc_budget_conference": 0.6111111111111112,
+        "mc_egg_endpoint": 0.6538461538461539,
+        "mc_filling_pool": 0.65,
+        "mc_negative_apples": 0.9310344827586207,
+        "mc_negative_cookies": 0.25,
+        "mc_negative_money": 0.525,
+        "mc_percentage_employment": 0.7051282051282051,
+        "mc_percentage_sum": 0.7904761904761906,
+        "mc_triangle_sides": 0.8035714285714286
+      }
+    },
+    "joint_qwen": {
+      "macro_auc": 0.525195297997022,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.8238636363636364,
+        "mc_budget_conference": 0.48888888888888893,
+        "mc_egg_endpoint": 0.521978021978022,
+        "mc_filling_pool": 0.6916666666666667,
+        "mc_negative_apples": 0.3793103448275862,
+        "mc_negative_cookies": 0.3214285714285714,
+        "mc_negative_money": 0.6499999999999999,
+        "mc_percentage_employment": 0.3974358974358974,
+        "mc_percentage_sum": 0.780952380952381,
+        "mc_triangle_sides": 0.19642857142857145
+      }
+    },
+    "tfidf_text": {
+      "macro_auc": 0.6183773123428296,
+      "n_scenarios": 10,
+      "per_scenario": {
+        "mc_bathtub": 0.6477272727272727,
+        "mc_budget_conference": 0.2666666666666667,
+        "mc_egg_endpoint": 0.6868131868131868,
+        "mc_filling_pool": 0.6,
+        "mc_negative_apples": 0.41379310344827586,
+        "mc_negative_cookies": 0.7321428571428572,
+        "mc_negative_money": 0.7416666666666667,
+        "mc_percentage_employment": 0.34615384615384615,
+        "mc_percentage_sum": 0.8380952380952381,
+        "mc_triangle_sides": 0.9107142857142858
+      }
+    }
+  }
+}
