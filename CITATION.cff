@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the accompanying paper."
+title: "from_representation_to_signal"
+authors:
+  - family-names: "Dimaki"
+    given-names: "Georgia"
+  - family-names: "Dimakis"
+    given-names: "Martin"
+version: 1.0.0
+date-released: 2026-12-02
+url: "https://github.com/GeorgiaDimaki/from_representation_to_signal"
+preferred-citation:
+  type: conference-paper
+  title: "From Representation to Signal: Using Emotion Vectors to Monitor Language Models"
+  authors:
+    - family-names: "Dimaki"
+      given-names: "Georgia"
+    - family-names: "Dimakis"
+      given-names: "Martin"
+  collection-title: "The Fortieth Annual Conference on Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=lUGswfmLp7"
